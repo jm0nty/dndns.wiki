@@ -19,9 +19,9 @@ and others for reporting bug fixes. Thanks!
 RobIII - Improved slow DNS resolution & added support for retrieving multiple DNS servers
 
 Quick HOWTO Reference (Code Samples)
-How to do a basic name lookup - A Record Lookup
-How to do a reverse name lookup - PTR Record Lookup
-[How to lookup SPF Records - TXT Record Lookup](How-to-Lookup-SPF-Records-for-a-Domain)
-How to discover Mail server for a particular Domain - MX Record Lookup
+* How to do a basic name lookup - A Record Lookup
+* How to do a reverse name lookup - PTR Record Lookup
+* [How to lookup SPF Records - TXT Record Lookup](How-to-Lookup-SPF-Records-for-a-Domain)
+* How to discover Mail server for a particular Domain - MX Record Lookup
 
 For an extensive RFC reference for DNS: http://www.dns.net/dnsrd/rfc/
