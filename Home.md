@@ -4,7 +4,7 @@
 * [How to do a basic name lookup - A Record Lookup](How-to-do-a-DNS-Name-Lookup)
 * [How to do a reverse name lookup - PTR Record Lookup](How-to-do-a-Reverse-Name-Lookup-(PTR))
 * [How to lookup SPF Records - TXT Record Lookup](How-to-Lookup-SPF-Records-for-a-Domain)
-* How to discover Mail server for a particular Domain - MX Record Lookup
+* [How to discover Mail server for a particular Domain - MX Record Lookup](How-to-discover-Mail-Servers-for-a-particular-Domain)
 
 For an extensive RFC reference for DNS: http://www.dns.net/dnsrd/rfc/
 
