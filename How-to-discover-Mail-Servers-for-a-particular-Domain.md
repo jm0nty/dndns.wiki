@@ -2,8 +2,11 @@
 In this example, gmail.com will server as a good example due to the complexity of the output.
 
 **The Inputs** - what is required to lookup a mail server?
+
 **The domain** - in this case 'gmail.com'
+
 **The Record Type** - in this case use NsType.MX to specify MailExchange
+
 
 **The Outputs** - what will the DnDns object model return?
 
