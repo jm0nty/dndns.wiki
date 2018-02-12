@@ -1,5 +1,3 @@
-# How to do a DNS Name Lookup
-
 ## Example of a DNS lookup of www.google.com using the DnDns Library
 ```csharp
 using System;
