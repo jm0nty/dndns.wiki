@@ -1,5 +1,7 @@
 # A .NET DNS Client Resolver Library
 
+A DNS protocol library written completely in managed code (C#). Supports common DNS records types like A, CNAME, MX, SRV, and more. Works on Windows .NET 2.0, 3., Mono 2.0, and .NET CF 2.0 for Pocket PC / Windows Mobile. Supports DNS resoluiton using both UDP and TCP protocols.
+
 ## Quick HOWTO Reference (Code Samples)
 * [How to do a basic name lookup - A Record Lookup](How-to-do-a-DNS-Name-Lookup)
 * [How to do a reverse name lookup - PTR Record Lookup](How-to-do-a-Reverse-Name-Lookup-(PTR))
@@ -7,9 +9,6 @@
 * [How to discover Mail server for a particular Domain - MX Record Lookup](How-to-discover-Mail-Servers-for-a-particular-Domain)
 
 For an extensive RFC reference for DNS: http://www.dns.net/dnsrd/rfc/
-
-# Project Description
-A DNS protocol library written completely in managed code (C#). Supports common DNS records types like A, CNAME, MX, SRV, and more. Works on Windows .NET 2.0, 3., Mono 2.0, and .NET CF 2.0 for Pocket PC / Windows Mobile. Supports DNS resoluiton using both UDP and TCP protocols.
 
 ## Background Information (my blog)
 http://securitythroughabsurdity.com/2008/02/dndns-net-dns-client-library-resolver.html.
