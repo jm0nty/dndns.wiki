@@ -1,4 +1,4 @@
-## Example of a DNS lookup of www.google.com using the DnDns Library
+### Example of a DNS lookup of www.google.com using the DnDns Library
 ```csharp
 using System;
 using System.Collections.Generic;
