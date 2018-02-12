@@ -11,12 +11,12 @@ http://securitythroughabsurdity.com/2008/12/pocket-dndns-release-1.html.
 AAAA, AFSDB, A, ATMA, CNAME, HINFO, ISDN, LOC, MB, , MG, MINFO, MR, MX, NS, PTR, RP, RT, SOA, SRV, TXT, WKS, X25, TSIG
 
 ## Acknowledgments
-N. Young - Provided initial code for TCP support.
-A. Westerhold - linux/unix DNS server detection
-Stefano - for finding a series of bugs casting from bytes to short
-dgoslin - for adding support for TSIG
-and others for reporting bug fixes. Thanks!
-RobIII - Improved slow DNS resolution & added support for retrieving multiple DNS servers
+* * N. Young - Provided initial code for TCP support.
+* A. Westerhold - linux/unix DNS server detection
+* Stefano - for finding a series of bugs casting from bytes to short
+* dgoslin - for adding support for TSIG
+* RobIII - Improved slow DNS resolution & added support for retrieving multiple DNS servers
+* and others for reporting bug fixes. Thanks!
 
 ## Quick HOWTO Reference (Code Samples)
 * How to do a basic name lookup - A Record Lookup
