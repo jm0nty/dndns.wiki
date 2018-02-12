@@ -1,5 +1,5 @@
 ## Quick HOWTO Reference (Code Samples)
-* How to do a basic name lookup - A Record Lookup
+* [How to do a basic name lookup - A Record Lookup](How-to-do-a-DNS-Name-Lookup)
 * How to do a reverse name lookup - PTR Record Lookup
 * [How to lookup SPF Records - TXT Record Lookup](How-to-Lookup-SPF-Records-for-a-Domain)
 * How to discover Mail server for a particular Domain - MX Record Lookup
