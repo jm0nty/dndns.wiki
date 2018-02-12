@@ -5,6 +5,7 @@ SPF Records are simple TXT Record types within the DNS System.
 string dnsServer = "192.168.0.1";
 string domainToResolve = "atgi.com";
 
+```
 // Use NsType.TXT for SPF lookups
 DnsQueryRequest request = new DnsQueryRequest();
 DnsQueryResponse response = request.Resolve(dnsServer, domainToResolve, NsType.TXT, NsClass.INET, ProtocolType.Udp);
@@ -23,7 +24,7 @@ foreach (IDnsRecord record in response.Answers)
     Console.WriteLine("  |--- TTL: " + record.DnsHeader.TimeToLive);
     Console.WriteLine();
 }
-
+```
 
 Output
 Bytes received: 88
